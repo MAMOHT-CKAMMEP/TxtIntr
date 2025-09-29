@@ -1,0 +1,15 @@
+calculator
+calc
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*~
+*.bak
+*.backup
+build/
+dist/
+*.log
